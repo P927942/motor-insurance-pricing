@@ -1,0 +1,9 @@
+step,rows_affected,detail
+Drop severity rows of unknown policies,195,"claim cost removed: 788,714"
+Cap single claims,41,"cap = 100,000; cost cut = 10,607,020 (17.7% of total)"
+Policies with claims in the frequency file but no severity record,9116,treated as zero-payout claims; ClaimNb is now the number of paid claims
+Cap the claim count,8,cap = 4
+Cap exposure,1224,cap = 1.0 year
+Cap VehAge,1116,cap = 30
+Cap DrivAge,401,cap = 90
+Cap BonusMalus,209,cap = 150

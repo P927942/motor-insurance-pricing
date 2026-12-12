@@ -1,0 +1,20 @@
+# All the settings of the project live here.
+# Change a number here and re-run the notebooks - no code changes needed.
+
+seed: 42
+
+cleaning:
+  max_exposure: 1.0        # a policy cannot be active for more than 1 year
+  max_claim_count: 4       # policies with more paid claims are treated as having 4
+  severity_cap: 100000     # each single claim is capped at this amount
+  max_vehicle_age: 30
+  max_driver_age: 90
+  max_bonus_malus: 150
+
+split:
+  test_size: 0.2           # final test set, touched only once at the end
+  n_folds: 5               # cross-validation folds on the remaining 80%
+
+modeling:
+  tweedie_power: 1.5       # used for the pure premium (cost per year) model
+  premium_loading: 0.25    # extra % added on top of the predicted cost (portfolio simulation)

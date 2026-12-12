@@ -1,0 +1,4 @@
+our pricing,competitor,customers_lost,our_loss_ratio_before,our_loss_ratio_after
+Flat price,GBM x Baseline-severity,0.606749113220209,0.8016558703958113,1.3905880563108461
+GLM x GLM,GBM x Baseline-severity,0.45649432534678436,0.8042525319035693,0.9963477082631922
+GBM x Baseline-severity,GLM x GLM,0.3544464355508359,0.800935357440663,0.7806089325935637

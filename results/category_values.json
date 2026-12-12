@@ -1,0 +1,72 @@
+{
+  "Area": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "VehBrand": [
+    "B1",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6"
+  ],
+  "VehGas": [
+    "Diesel",
+    "Regular"
+  ],
+  "Region": [
+    "Alsace",
+    "Aquitaine",
+    "Auvergne",
+    "Basse-Normandie",
+    "Bourgogne",
+    "Bretagne",
+    "Centre",
+    "Champagne-Ardenne",
+    "Corse",
+    "Franche-Comte",
+    "Haute-Normandie",
+    "Ile-de-France",
+    "Languedoc-Roussillon",
+    "Limousin",
+    "Midi-Pyrenees",
+    "Nord-Pas-de-Calais",
+    "Pays-de-la-Loire",
+    "Picardie",
+    "Poitou-Charentes",
+    "Provence-Alpes-Cotes-D'Azur",
+    "Rhone-Alpes"
+  ],
+  "ranges": {
+    "VehPower": [
+      4,
+      15
+    ],
+    "VehAge": [
+      0,
+      30
+    ],
+    "DrivAge": [
+      18,
+      90
+    ],
+    "BonusMalus": [
+      50,
+      150
+    ],
+    "Density": [
+      1,
+      27000
+    ]
+  }
+}

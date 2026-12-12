@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.DS_Store
+
+# data files are large: download them again, see the README
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# recreated by notebooks 03 to 06
+results/oof_*.csv
+models/*.joblib

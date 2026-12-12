@@ -1,9 +1,7 @@
-pandas
+scikit-learn==1.6.1
 numpy
-scikit-learn
-matplotlib
-pyyaml
+pandas
+scipy
 joblib
+pyyaml
 streamlit
-pytest
-jupyter
